@@ -1,0 +1,75 @@
+/* RESET DASAR */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #ffffff;
+}
+
+/* NAVBAR POLOS */
+.navbar {
+    background: #0d6efd !important;
+    padding: 10px;
+}
+
+.navbar-brand,
+.nav-link {
+    color: #ffffff !important;
+}
+
+/* CARD POLOS */
+.card {
+    border: 1px solid #ddd;
+    background: #ffffff;
+}
+
+.card-header {
+    background: #f1f1f1 !important;
+    padding: 10px;
+    font-weight: bold;
+}
+
+.card-body {
+    padding: 15px;
+}
+
+/* TABLE POLOS */
+.table th {
+    background: #f1f1f1;
+}
+
+.table th, .table td {
+    padding: 8px;
+    border: 1px solid #ddd;
+}
+
+/* BUTTON POLOS */
+.btn {
+    border: 1px solid #ccc;
+    padding: 6px 12px;
+    border-radius: 3px;
+    background: #e9e9e9;
+    color: #000;
+}
+
+.btn:hover {
+    background: #dcdcdc;
+}
+
+/* FORM POLOS */
+.form-control {
+    border: 1px solid #ccc;
+    padding: 6px;
+    border-radius: 3px;
+}
+
+/* GAMBAR */
+.img-thumbnail {
+    border: 1px solid #ccc;
+    padding: 3px;
+    max-width: 100%;
+}
